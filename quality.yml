@@ -1,0 +1,6 @@
+rules:
+  - id: meter-explicit-equality
+    languages: [c]
+    severity: INFO
+    message: Use an explicit comparison with zero for string equality.
+    pattern: "!strcmp($A, $B)"
